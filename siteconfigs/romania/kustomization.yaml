@@ -1,0 +1,9 @@
+resources:
+- site-config.yaml
+- extra-manifests/cloudlens-namespace.yaml
+- extra-manifests/cloudlens-scc.yaml
+- extra-manifests/cloudlens-nad.yaml
+- extra-manifests/cloudlens-channel.yaml
+- extra-manifests/cloudlens-placement.yaml
+- extra-manifests/cloudlens-subscription.yaml
+

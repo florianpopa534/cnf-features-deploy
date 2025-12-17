@@ -1,0 +1,15 @@
+apiVersion: ran.openshift.io/v1
+kind: SiteConfig
+metadata:
+  name: romania
+  namespace: clusters-sub
+spec:
+  clusters:
+  - clusterName: romania
+    baseDomain: example.com
+    clusterLabels:
+      site: romania
+      env: prod
+    extraManifests:
+      searchPaths:
+      - extra-manifests/

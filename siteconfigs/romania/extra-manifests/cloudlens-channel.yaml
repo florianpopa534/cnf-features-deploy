@@ -1,0 +1,14 @@
+apiVersion: apps.open-cluster-management.io/v1
+kind: Channel
+metadata:
+  annotations:
+    apps.open-cluster-management.io/reconcile-rate: high
+  name: hghtcom-artifactory-helm-local-cloudlens-cloudlens-sensor
+  namespace: open-cluster-management
+  labels:
+    app: myapp
+spec:
+  type: HelmRepo
+  #pathname: 'http://10.128.0.2:8086'
+  pathname: 'http://10.38.212.113:8086'
+  insecureSkipVerify: true

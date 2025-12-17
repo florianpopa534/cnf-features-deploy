@@ -1,0 +1,20 @@
+apiVersion: cluster.open-cluster-management.io/v1beta1
+kind: Placement
+metadata:
+  name: cloudlens-sensor-placement-1
+  namespace: cloudlens-sensor-namespace-doi
+  labels:
+    app: cloudlens-sensor
+spec:
+  clusterSets:
+    - default
+  placement:
+    local: true
+  predicates:
+    - requiredClusterSelector:
+        labelSelector:
+          matchExpressions:
+            - key: name
+              operator: In
+              values:
+                - local-cluster
