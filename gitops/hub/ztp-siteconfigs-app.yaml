@@ -7,8 +7,10 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/florianpopa534/cnf-features-deploy
-    targetRevision: main
+    #repoURL: https://github.com/florianpopa534/cnf-features-deploy
+    repoURL: git@github.com:florianpopa534/cnf-features-deploy.git
+    #targetRevision: main
+    targetRevision: appstudio-cnf-tests-4-19
     path: siteconfigs
 
   destination:
